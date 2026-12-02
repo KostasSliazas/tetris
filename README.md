@@ -14,3 +14,5 @@ Included:
 One important limitation: JavaScript syntax passes a check, but I spotted a rotation bug affecting rectangular pieces (especially the long I-piece). I couldn't apply the correction because data analysis has reached its current usage limit. It should become available again in approximately 24 hours, though that's only an estimate.
 
 So this is a working first draft, not yet a fully tested final version.
+
+funny thing that AI made it not rotate but change parts, but I have left it just for fun.
